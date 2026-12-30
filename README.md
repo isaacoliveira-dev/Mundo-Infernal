@@ -1,97 +1,140 @@
-# 🔥 MUNDO DE INFERNAL
+<div align="center">
 
-<p align="center">
-  <strong>Uma jornada começa com a escolha de quem você será.</strong>
-</p>
+# 🔥 MUNDO INFERNAL
 
-<p align="center">
-  ⚔️ RPG • 🧙 Classes • 🐍 Python
-</p>
+### *O início de uma jornada em um mundo de fantasia.*
+
+Um projeto de RPG em Python inspirado em classes, atributos e na criação de personagens.
+
+<br>
+
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-orange?style=for-the-badge)
+![Projeto](https://img.shields.io/badge/Projeto-Autorais-7B2CBF?style=for-the-badge)
+
+</div>
 
 ---
 
 ## 🌑 Sobre o projeto
 
-**Mundo de Infernal** é um projeto de RPG desenvolvido em Python, com a proposta de apresentar um universo de fantasia no qual o jogador inicia sua jornada escolhendo um nome e uma classe para seu personagem.
+**Mundo Infernal** é um projeto desenvolvido em Python que marca o começo da construção de um jogo no estilo RPG.
 
-O projeto reúne diferentes classes, cada uma com seus próprios atributos e características. A ideia é construir, aos poucos, a base de um sistema de criação de personagens para um jogo de RPG.
+A proposta é permitir que o jogador entre nesse universo, informe seu nome e escolha uma classe para iniciar sua jornada. Cada classe possui seus próprios atributos, criando diferentes possibilidades de personagens.
 
-> Cada classe tem seu próprio estilo. A escolha define o começo da jornada.
+Este projeto está em desenvolvimento e representa uma etapa prática dos meus estudos em **Desenvolvimento de Sistemas**, principalmente na linguagem Python e nos fundamentos da Programação Orientada a Objetos.
 
-## 🛡️ Classes e personagens
-
-O código apresenta diferentes perfis de personagens:
-
-| Classe | Característica |
-|:--|:--|
-| ⚔️ Guerreiro | Equilíbrio entre vida, ataque e defesa. |
-| 🏹 Arqueiro | Personagem com atributos distribuídos entre vida, mana e ataque. |
-| 🔮 Mago | Grande reserva de mana e foco em magia. |
-| 🗡️ Assassino | Alto ataque e furtividade. |
-| 🛡️ Paladino | Defesa e proteção como destaques. |
-| 🪙 Ladrão | Agilidade e furtividade. |
-| 🧘 Monge | Espiritualidade como atributo especial. |
-| ☠️ Necromante | Poder de invocação e grande quantidade de mana. |
-| ✨ Feiticeiro | Especialização em magia. |
-| 🪓 Bárbaro | Força e resistência física. |
-| 💰 Mercador | Personagem com especialização em comércio. |
-
-## 📊 Atributos
-
-Cada personagem possui atributos que representam suas características:
-
-- ❤️ **Vida:** resistência do personagem.
-- 🔵 **Mana:** energia disponível para habilidades mágicas.
-- ⚔️ **Ataque:** capacidade ofensiva.
-- 🛡️ **Defesa:** capacidade de reduzir danos.
-- ✨ **Atributos especiais:** furtividade, proteção, espiritualidade, invocação, magia ou comércio, dependendo da classe.
-
-## 🧰 Tecnologias utilizadas
-
-- **Python 3**
-- **Programação Orientada a Objetos (POO)**
-- Classes, métodos, atributos e entrada de dados com `input()`
-
-## ▶️ Como executar
-
-1. Instale o [Python](https://www.python.org/downloads/).
-2. Clone este repositório:
-
-   ```bash
-   git clone https://github.com/isaacoliveira-dev/Mundo-Infernal.git
-   ```
-
-3. Entre na pasta do projeto:
-
-   ```bash
-   cd Mundo-Infernal
-   ```
-
-4. Execute o arquivo:
-
-   ```bash
-   python mundo_infernal.py
-   ```
-
-## 🎯 Objetivo de aprendizagem
-
-Este projeto faz parte da minha jornada de aprendizado em Desenvolvimento de Sistemas. Com ele, pratico conceitos fundamentais de Python e Programação Orientada a Objetos, especialmente a criação de classes, definição de atributos, métodos e interação inicial com o usuário.
-
-O código representa uma versão inicial do projeto e poderá receber novas funcionalidades conforme meu aprendizado evoluir.
-
-## 🚧 Próximos passos
-
-- [ ] Finalizar a seleção de classes pelo jogador.
-- [ ] Exibir os atributos da classe escolhida.
-- [ ] Implementar validação das escolhas.
-- [ ] Desenvolver um sistema de batalhas.
-- [ ] Criar habilidades específicas para cada classe.
-- [ ] Expandir o universo e a história do jogo.
+> ⚔️ *Toda grande aventura começa com uma escolha.*
 
 ---
 
-<p align="center">
-  Desenvolvido por <strong>Isaac Oliveira</strong> 🐍
-  <br>
-  <a href="https://github.com/isaacoliveira-dev">GitHub</a>
-</p>
+## 🧙 Escolha sua classe
+
+O universo de Mundo Infernal conta com diferentes classes, cada uma com características próprias:
+
+| Classe | Especialidade |
+|:--|:--|
+| ⚔️ **Guerreiro** | Força, vida e combate direto |
+| 🏹 **Arqueiro** | Combate à distância |
+| 🔮 **Mago** | Mana e poder mágico |
+| 🗡️ **Assassino** | Ataque e furtividade |
+| 🛡️ **Paladino** | Proteção e resistência |
+| 🪙 **Ladrão** | Furtividade e agilidade |
+| 🧘 **Monge** | Espiritualidade |
+| ☠️ **Necromante** | Invocação |
+| ✨ **Feiticeiro** | Magia |
+| 🪓 **Bárbaro** | Força física |
+| 💰 **Mercador** | Comércio |
+
+---
+
+## 📊 Sistema de atributos
+
+Cada personagem possui atributos que definem suas características dentro do jogo.
+
+| Atributo | Descrição |
+|:--|:--|
+| ❤️ **Vida** | Representa a resistência do personagem. |
+| 🔵 **Mana** | Energia utilizada para poderes e habilidades mágicas. |
+| ⚔️ **Ataque** | Representa o potencial ofensivo. |
+| 🛡️ **Defesa** | Representa a capacidade de resistir a ataques. |
+| ✨ **Atributo especial** | Característica exclusiva de determinadas classes. |
+
+Algumas classes também possuem atributos especiais, como **furtividade, proteção, espiritualidade, invocação, magia e comércio**.
+
+---
+
+## 🖥️ Tecnologias e conceitos
+
+<div align="left">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</div>
+
+- Python 3
+- Programação Orientada a Objetos (POO)
+- Criação de classes e objetos
+- Atributos e métodos
+- Entrada de dados com `input()`
+- Organização da lógica do programa
+
+---
+
+## 🚀 Como executar
+
+### 1. Clone o repositório
+
+```bash
+git clone https://github.com/isaacoliveira-dev/Mundo-Infernal.git
+```
+
+### 2. Acesse a pasta
+
+```bash
+cd Mundo-Infernal
+```
+
+### 3. Execute o projeto
+
+```bash
+python mundo_infernal.py
+```
+
+**Requisito:** ter o Python 3 instalado na máquina.
+
+---
+
+## 🗺️ Desenvolvimento do projeto
+
+O projeto está em sua versão inicial. Estas são algumas das funcionalidades planejadas para as próximas etapas:
+
+- [ ] Finalizar a seleção da classe escolhida.
+- [ ] Criar e apresentar o personagem selecionado.
+- [ ] Exibir os atributos de cada personagem.
+- [ ] Implementar validação das opções.
+- [ ] Desenvolver um sistema de batalhas.
+- [ ] Criar habilidades específicas para cada classe.
+- [ ] Desenvolver uma progressão de níveis e experiência.
+
+---
+
+## 🎯 Objetivo
+
+O Mundo Infernal é um projeto de aprendizagem e evolução. Estou utilizando a ideia de um RPG para praticar programação de forma criativa, transformar conceitos teóricos em código e desenvolver minha lógica de programação.
+
+A intenção é expandir o projeto gradualmente, adicionando novas mecânicas conforme avanço nos estudos.
+
+---
+
+<div align="center">
+
+### 👨‍💻 Desenvolvido por Isaac Oliveira
+
+**Estudante de Desenvolvimento de Sistemas**
+
+[![GitHub](https://img.shields.io/badge/GitHub-isaacoliveira--dev-181717?style=for-the-badge&logo=github)](https://github.com/isaacoliveira-dev)
+
+*Cada linha de código é mais um passo nessa jornada.* 🐍
+
+</div>
